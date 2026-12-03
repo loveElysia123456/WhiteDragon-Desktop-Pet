@@ -1,12 +1,12 @@
 # 更新日志
 
-按版本记录功能新增、优化、修复及归档差异。当前文档对应 **v0.3.4**，尚未在 GitHub 上架发行附件。
+按版本记录功能新增、优化、修复及归档差异。各版本 ZIP 可在 [Releases](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases) 下载。
 
 ## v0.3.4｜气泡避让，不再挡脸
 
 - **优化：** 单手挂在上沿或贴顶趴卧时，气泡优先显示在角色侧边；没有空位就不弹。
 - **修复：** 切换动作时重新检查气泡位置，避免遮挡角色。立绘与动作无变动。
-- **拟用附件名：** `WhiteDragon-v0.3.4.zip`。
+- **发行附件：** [WhiteDragon-v0.3.4.zip](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/download/v0.3.4/WhiteDragon-v0.3.4.zip)。
 
 ## v0.3.3｜左侧探头与顶部单手悬挂
 
