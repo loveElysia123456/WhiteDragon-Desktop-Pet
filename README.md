@@ -6,9 +6,7 @@
 
 ## 下载与运行
 
-> 仓库目前只整理文档，尚未在 GitHub 上架安装包或预览素材。版本变更见 [CHANGELOG.md](CHANGELOG.md)。
-
-发行包上架后，可在 Releases 选择版本。建议从 **v0.3.4** 开始。将 `WhiteDragon-v0.3.4.zip` 完整解压，进入对应分支运行 `WhiteDragon.exe`。
+到 [Releases](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases) 查看全部 11 个版本。新用户推荐 [v0.3.4](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/tag/v0.3.4)：下载 [WhiteDragon-v0.3.4.zip](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/download/v0.3.4/WhiteDragon-v0.3.4.zip)，完整解压后进入对应分支运行 `WhiteDragon.exe`。各版本变更见 [CHANGELOG.md](CHANGELOG.md)。
 
 > 请保持 `WhiteDragon.exe` 与同目录的 `dragon.frames` 放在一起，不要单独移动运行。
 
@@ -17,7 +15,7 @@
 | `PetOnly/` | **纯桌宠版**。动作和气泡台词完全离线，点击气泡不会打开网页。 |
 | `QuickChat/` | **快捷聊天版**。点击气泡或菜单「打开 ChatGPT」，默认使用系统浏览器打开官网首页，不绑定账号或预设对话。可自行在 `ChatURL.txt` 填入自己的 ChatGPT 对话链接；不要公开分享这个配置。 |
 | `SOURCE/` | 两个分支共用的源代码。只使用桌宠，无需自行编译。 |
-| 版本 GIF | 与三个目录同层的效果预览。动图使用程序的渲染和布局逻辑生成，并非 Windows 实机录屏。 |
+| 版本 GIF | 与三个目录同层的效果预览。基于当版素材生成，并非 Windows 实机录屏。 |
 
 早期未分支的版本保留单包结构。
 
