@@ -2,6 +2,34 @@
 
 按版本记录功能新增、优化、修复及归档差异。各版本 ZIP 可在 [Releases](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases) 下载。
 
+## v0.6.2｜全动作统一校色
+
+- **优化：** 校准全部 129 张程序帧，分别处理白色亮面、淡紫阴影和肤色，减少动作切换时的跳色。保留轮廓、抓点和动作节奏。
+- **验证：** Windows x64 双版已通过交叉编译、离线渲染和解压校验，本构建尚未在 Windows 实机验证。
+- **发行附件：** [WhiteDragon-v0.6.2.zip](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/download/v0.6.2/WhiteDragon-v0.6.2.zip)，随附 6 张逐帧对照图和取色 CSV。
+
+## v0.6.1｜高清悬挂与趴窝肤色
+
+- **优化：** 悬挂与回挂使用同一套高清立绘，等比放大约 6%，保留上沿抓点。日常趴窝肤色向起身、站立对齐；起飞时的内层发束单独收淡。
+- **发行附件：** [WhiteDragon-v0.6.1.zip](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/download/v0.6.1/WhiteDragon-v0.6.1.zip)。
+
+## v0.6.0｜掉落连招与撑起过渡
+
+- **新增：** 顶部彩蛋在眩晕与起飞之间加入侧身撑起；保留蚊香眼和环绕星星，并更新撑起、起飞表情。
+- **优化：** R2 修正坠落偏灰和半透明换帧。R3 重绘高清坠落并逐段校正白紫配色。
+- **发行附件：** [WhiteDragon-v0.6.0-R3.zip](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/download/v0.6.0/WhiteDragon-v0.6.0-R3.zip)。R2 / R3 不另立版本号。
+
+## v0.5.0｜坠落重绘与快捷聊天客户端优先（预发布）
+
+- **新增：** 后仰坠落和躺地眩晕动画。QuickChat 优先打开 Windows 客户端，无法打开时回退网页。
+- **发行记录：** [v0.5.0 预发布](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/tag/v0.5.0)。
+
+## v0.4｜挂沿掉落彩蛋
+
+- **新增：** 悬挂时快速连续双击两次，触发掉落、眩晕与扇翅回挂。
+- **调整：** 清理带用户名字或个人使用习惯的离线气泡台词。
+- **发行记录：** [v0.4](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/tag/v0.4)。
+
 ## v0.3.4｜气泡避让，不再挡脸
 
 - **优化：** 单手挂在上沿或贴顶趴卧时，气泡优先显示在角色侧边；没有空位就不弹。
