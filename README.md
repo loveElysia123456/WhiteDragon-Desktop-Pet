@@ -37,8 +37,8 @@
 
 ## 来源、许可与反馈
 
-本项目为非官方同人作品，与 OpenAI、ChatGPT 及角色作者没有官方合作或背书。造型参考：[龙娘客厅 · GPT 小姐](https://whitedragonnest.com/studio/)。
+白色大肥龙是独立制作的 Windows 桌宠，角色造型参考自[龙娘客厅 · GPT 小姐](https://whitedragonnest.com/studio/)。本项目与 OpenAI、ChatGPT 及参考作品作者无官方合作或背书。QuickChat 默认仅通过浏览器打开 ChatGPT 官网，不接入 ChatGPT API，也不修改客户端。
 
-代码与角色素材分别核对许可。[上游素材声明](https://github.com/MissGPT-DragonDen/gpt-miss-pet/blob/main/ASSET_RIGHTS.md)只涵盖发布者有权处置的部分，不覆盖第三方角色、设计或参考图权利。
+**源代码与美术素材分别说明。** 发行包中的源码供查阅，项目尚未为自有代码声明开源许可证。角色立绘、运行时动画帧（`dragon.frames`）、程序图标与演示 GIF 不作为源码许可的一部分。[上游素材声明](https://github.com/MissGPT-DragonDen/gpt-miss-pet/blob/main/ASSET_RIGHTS.md)中的 CC0 仅涵盖上游发布者有权处置的贡献，不涵盖第三方角色设计、参考素材或商标。素材署名用于说明来源，不代表已取得再分发授权。
 
-欢迎通过 GitHub Issues 反馈问题或建议。请注明 Windows 版本、肥龙版本及分支，并列出复现步骤。贴边或显示问题请补充屏幕分辨率和系统缩放比例；上传截图前请遮挡私人对话链接。
+遇到问题或有改进建议，欢迎提交 [GitHub Issues](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/issues)。请附上桌宠版本、所用分支和复现步骤；涉及显示问题时，也请注明屏幕分辨率和系统缩放比例。
