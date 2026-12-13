@@ -2,6 +2,13 @@
 
 按版本记录功能新增、优化、修复及归档差异。各版本 ZIP 可在 [Releases](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases) 下载。
 
+## v0.6.3｜捉宠与起身动作补帧
+
+- **优化：** 补齐挂沿彩蛋的坠落、撑起与起飞过渡，减少突然跳切。
+- **优化：** 重做趴窝、撑起、站立及反向过渡，重新对齐头部、尾巴和着地位置，减轻衣服线条粗细跳变。
+- **版本：** 采用原版 fix 2，保留原有关键帧，不包含后续两轮校色。Windows x64 双版已完成交叉编译与解压校验，未做 Windows 实机交互验证。
+- **发行附件：** [WhiteDragon-v0.6.3.zip](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/download/v0.6.3/WhiteDragon-v0.6.3.zip)。
+
 ## v0.6.2｜全动作统一校色
 
 - **优化：** 校准全部 129 张程序帧，分别处理白色亮面、淡紫阴影和肤色，减少动作切换时的跳色。保留轮廓、抓点和动作节奏。
