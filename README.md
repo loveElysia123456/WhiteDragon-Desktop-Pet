@@ -6,18 +6,16 @@
 
 ## 下载与运行
 
-最新版本 **v0.6.2**：[下载 WhiteDragon-v0.6.2.zip](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/download/v0.6.2/WhiteDragon-v0.6.2.zip) · [本版说明](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/tag/v0.6.2) · [历史版本](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases) · [更新日志](CHANGELOG.md)。
+最新版本 **v0.6.3**：[下载 WhiteDragon-v0.6.3.zip](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/download/v0.6.3/WhiteDragon-v0.6.3.zip) · [本版说明](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases/tag/v0.6.3) · [历史版本](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/releases) · [更新日志](CHANGELOG.md)。
 
-完整解压 ZIP，进入 `PetOnly/` 或 `QuickChat/` 运行 `WhiteDragon.exe`。发行包内附 `更新说明.md`。
+完整解压 ZIP，运行 `WhiteDragon-PetOnly.exe`（纯桌宠），或 `WhiteDragon-QuickChat.exe`（快捷聊天）。
 
-> 请保持 `WhiteDragon.exe` 与同目录的 `dragon.frames` 放在一起，不要单独移动运行。
+> 请将两个 EXE 与 `dragon.frames`、`dragon.interp`、`dragon.trick` 保持在同一目录，不要单独移动 EXE。
 
 | 内容 | 说明 |
 | --- | --- |
-| `PetOnly/` | **纯桌宠版**。动作和气泡台词完全离线，点击气泡不会打开网页。 |
-| `QuickChat/` | **快捷聊天版**。点击气泡或菜单「打开 ChatGPT」，优先启动官方 Windows 客户端；找不到或启动失败时由默认浏览器打开官网首页。也可通过右键菜单直接打开网页；网页链接可在 `ChatURL.txt` 配置，默认不绑定账号或对话。不要公开分享带有私人链接的配置。 |
-| `SOURCE/` | 两个分支共用的源代码。只使用桌宠，无需自行编译。 |
-| `GIF/` | 当版动作预览。基于当版素材生成，并非 Windows 实机录屏。 |
+| `WhiteDragon-PetOnly.exe` | **纯桌宠版**。动作和气泡台词完全离线，点击气泡不会打开网页。 |
+| `WhiteDragon-QuickChat.exe` | **快捷聊天版**。点击气泡或菜单「打开 ChatGPT」，优先启动官方 Windows 客户端；找不到或启动失败时由默认浏览器打开官网首页。也可通过右键菜单直接打开网页；网页链接可在 `ChatURL.txt` 配置，默认不绑定账号或对话。不要公开分享带有私人链接的配置。 |
 
 v0.6.2 的 `GIF/逐帧校色表/` 另附 129 张程序帧的前后对照和取色数据。该版本已完成交叉编译、离线渲染与解压校验，尚未在 Windows 实机验证。
 
@@ -44,6 +42,6 @@ v0.6.2 的 `GIF/逐帧校色表/` 另附 129 张程序帧的前后对照和取�
 
 白色大肥龙是独立制作的 Windows 桌宠，角色造型参考自[龙娘客厅 · GPT 小姐](https://whitedragonnest.com/studio/)。本项目与 OpenAI、ChatGPT 及参考作品作者无官方合作或背书。QuickChat 只负责启动官方客户端或打开网页，不接入 ChatGPT API，也不修改客户端。
 
-**源代码与美术素材分别说明。** 发行包中的源码供查阅，项目尚未为自有代码声明开源许可证。角色立绘、运行时动画帧（`dragon.frames`）、程序图标与演示 GIF 不作为源码许可的一部分。[上游素材声明](https://github.com/MissGPT-DragonDen/gpt-miss-pet/blob/main/ASSET_RIGHTS.md)中的 CC0 仅涵盖上游发布者有权处置的贡献，不涵盖第三方角色设计、参考素材或商标。素材署名用于说明来源，不代表已取得再分发授权。
+**源代码与美术素材分别说明。** 部分历史发行包附源码供查阅，项目尚未为自有代码声明开源许可证。角色立绘、运行时动画帧（`dragon.frames`）、程序图标与演示 GIF 不作为源码许可的一部分。[上游素材声明](https://github.com/MissGPT-DragonDen/gpt-miss-pet/blob/main/ASSET_RIGHTS.md)中的 CC0 仅涵盖上游发布者有权处置的贡献，不涵盖第三方角色设计、参考素材或商标。素材署名用于说明来源，不代表已取得再分发授权。
 
 遇到问题或有改进建议，欢迎提交 [GitHub Issues](https://github.com/loveElysia123456/WhiteDragon-Desktop-Pet/issues)。请附上桌宠版本、所用分支和复现步骤；涉及显示问题时，也请注明屏幕分辨率和系统缩放比例。
